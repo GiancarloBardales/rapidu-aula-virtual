@@ -1,0 +1,568 @@
+[
+  {
+    "slug": "excel-basico",
+    "title": "Excel Básico para Ofimática",
+    "category": "Excel",
+    "level": "Nivel Básico",
+    "duration": "6h 30m",
+    "instructor": "Ing. Valeria Salazar",
+    "rating": "4.8",
+    "description": "Domina Excel desde cero con práctica real: formatos, fórmulas, tablas, filtros, validación de datos y reportes simples para oficina.",
+    "learningOutcomes": [
+      "Crear hojas de cálculo limpias y consistentes (formatos, estilos y nombres).",
+      "Usar fórmulas esenciales y funciones comunes de oficina.",
+      "Construir tablas y reportes con filtros y ordenamiento.",
+      "Aplicar validación de datos para evitar errores en captura."
+    ],
+    "modules": [
+      {
+        "title": "Módulo 1 • Base sólida",
+        "lessons": [
+          {
+            "id": "exb-01",
+            "title": "Interfaz, cinta, hojas y referencias",
+            "minutes": 12,
+            "description": "Qué es un libro, hojas, rangos, referencias relativa/absoluta. Práctica guiada."
+          },
+          {
+            "id": "exb-02",
+            "title": "Formato profesional (número, fecha, tablas)",
+            "minutes": 14,
+            "description": "Formato de números, moneda, porcentaje, fechas y reglas básicas de estilo."
+          },
+          {
+            "id": "exb-03",
+            "title": "Atajos y productividad",
+            "minutes": 10,
+            "description": "Atajos que te ahorran tiempo: seleccionar, copiar, rellenar, navegación rápida."
+          }
+        ]
+      },
+      {
+        "title": "Módulo 2 • Fórmulas esenciales",
+        "lessons": [
+          {
+            "id": "exb-04",
+            "title": "SUMA, PROMEDIO, MAX, MIN",
+            "minutes": 14,
+            "description": "Cálculo rápido y control de valores extremos."
+          },
+          {
+            "id": "exb-05",
+            "title": "SI (IF) y lógica básica",
+            "minutes": 16,
+            "description": "Condiciones típicas: aprobación, alertas, descuentos, semáforos."
+          },
+          {
+            "id": "exb-06",
+            "title": "Contar y sumar con criterios (CONTAR.SI / SUMAR.SI)",
+            "minutes": 18,
+            "description": "Tablas de control: asistencia, inventario y ventas."
+          }
+        ]
+      },
+      {
+        "title": "Módulo 3 • Orden, filtros y tablas",
+        "lessons": [
+          {
+            "id": "exb-07",
+            "title": "Ordenar y filtrar correctamente",
+            "minutes": 12,
+            "description": "Errores comunes, filtros por texto/fecha, y buenas prácticas."
+          },
+          {
+            "id": "exb-08",
+            "title": "Tablas de Excel (estructuradas)",
+            "minutes": 14,
+            "description": "Ventajas de tablas: encabezados, estilos, referencias estructuradas."
+          },
+          {
+            "id": "exb-09",
+            "title": "Validación de datos + listas desplegables",
+            "minutes": 18,
+            "description": "Evita errores: listas, límites, mensajes y alertas."
+          }
+        ]
+      },
+      {
+        "title": "Módulo 4 • Reportes y gráficos",
+        "lessons": [
+          {
+            "id": "exb-10",
+            "title": "Gráficos básicos que se ven bien",
+            "minutes": 16,
+            "description": "Elegir el gráfico correcto, etiquetas, título y limpieza visual."
+          },
+          {
+            "id": "exb-11",
+            "title": "Impresión y configuración de página",
+            "minutes": 14,
+            "description": "Áreas de impresión, escalado, márgenes, encabezado/pie."
+          }
+        ]
+      },
+      {
+        "title": "Módulo 5 • Caso práctico",
+        "lessons": [
+          {
+            "id": "exb-12",
+            "title": "Caso: Control de asistencia",
+            "minutes": 22,
+            "description": "Hoja lista para oficina: validación, conteos y reportes."
+          },
+          {
+            "id": "exb-13",
+            "title": "Caso: Registro de gastos y presupuesto",
+            "minutes": 20,
+            "description": "Categorías, totales por mes, alertas con SI, y gráfico simple."
+          }
+        ]
+      }
+    ],
+    "evaluations": [
+      {
+        "id": "exb-q1",
+        "type": "Quiz",
+        "title": "Quiz 1 • Fundamentos y formatos",
+        "questionCount": 15,
+        "timeLimit": "15 min",
+        "passingScore": 70
+      },
+      {
+        "id": "exb-q2",
+        "type": "Quiz",
+        "title": "Quiz 2 • Fórmulas esenciales",
+        "questionCount": 20,
+        "timeLimit": "20 min",
+        "passingScore": 70
+      },
+      {
+        "id": "exb-ex",
+        "type": "Examen",
+        "title": "Examen final • Excel Básico",
+        "questionCount": 35,
+        "timeLimit": "35 min",
+        "passingScore": 75
+      }
+    ],
+    "resources": [
+      {
+        "title": "Plantilla: Control de asistencia (XLSX)",
+        "type": "Descarga",
+        "note": "Mock demo"
+      },
+      {
+        "title": "Cheatsheet: Fórmulas básicas",
+        "type": "PDF",
+        "note": "Mock demo"
+      },
+      {
+        "title": "Checklist: impresión y entrega de reportes",
+        "type": "PDF",
+        "note": "Mock demo"
+      }
+    ]
+  },
+  {
+    "slug": "excel-intermedio",
+    "title": "Excel Intermedio: Tablas dinámicas y análisis",
+    "category": "Excel",
+    "level": "Nivel Intermedio",
+    "duration": "8h 10m",
+    "instructor": "Mg. Diego Rojas",
+    "rating": "4.7",
+    "description": "Convierte datos en decisiones: limpieza, tablas dinámicas, segmentadores, funciones de búsqueda y visualización clara para gerencia.",
+    "learningOutcomes": [
+      "Construir tablas dinámicas y segmentadores para análisis rápido.",
+      "Usar BUSCARX (o BUSCARV) y funciones de texto/fecha para depurar datos.",
+      "Crear dashboards simples con gráficos y KPIs.",
+      "Definir métricas consistentes para reportes."
+    ],
+    "modules": [
+      {
+        "title": "Módulo 1 • Preparación de datos",
+        "lessons": [
+          {
+            "id": "exi-01",
+            "title": "Buenas prácticas de dataset (columnas, tipos, nulls)",
+            "minutes": 16,
+            "description": "Estandariza tu tabla para que Power Pivot/Dinámicas funcionen."
+          },
+          {
+            "id": "exi-02",
+            "title": "Limpieza rápida (TRIM/ESPACIOS, SUSTITUIR, TEXTO)",
+            "minutes": 18,
+            "description": "Normaliza texto, corrige formatos y evita duplicados."
+          },
+          {
+            "id": "exi-03",
+            "title": "Fechas y tiempos (HOY, FECHA, DIAS, MES)",
+            "minutes": 14,
+            "description": "Cortes mensuales, rangos de fechas y cálculo de antigüedad."
+          }
+        ]
+      },
+      {
+        "title": "Módulo 2 • Búsquedas y criterios",
+        "lessons": [
+          {
+            "id": "exi-04",
+            "title": "BUSCARX vs BUSCARV (casos reales)",
+            "minutes": 22,
+            "description": "Búsqueda por claves, valores por defecto, coincidencias exactas."
+          },
+          {
+            "id": "exi-05",
+            "title": "SUMAR.SI.CONJUNTO / CONTAR.SI.CONJUNTO",
+            "minutes": 20,
+            "description": "KPIs por región, por producto, por periodo."
+          }
+        ]
+      },
+      {
+        "title": "Módulo 3 • Tablas dinámicas",
+        "lessons": [
+          {
+            "id": "exi-06",
+            "title": "Crear tabla dinámica desde cero",
+            "minutes": 18,
+            "description": "Campos, valores, filtros, formato y orden."
+          },
+          {
+            "id": "exi-07",
+            "title": "Segmentadores y líneas de tiempo",
+            "minutes": 16,
+            "description": "Interacción tipo dashboard."
+          },
+          {
+            "id": "exi-08",
+            "title": "Cálculos: % del total, acumulados, diferencias",
+            "minutes": 22,
+            "description": "Comparativos y tendencias."
+          }
+        ]
+      },
+      {
+        "title": "Módulo 4 • Visualización y dashboard",
+        "lessons": [
+          {
+            "id": "exi-09",
+            "title": "Gráficos para gerencia: lo mínimo que funciona",
+            "minutes": 18,
+            "description": "Evita ruido; títulos, ejes, etiquetas, consistencia."
+          },
+          {
+            "id": "exi-10",
+            "title": "KPIs + tarjetas + semáforos",
+            "minutes": 20,
+            "description": "Diseño limpio y rápido."
+          }
+        ]
+      },
+      {
+        "title": "Módulo 5 • Caso práctico",
+        "lessons": [
+          {
+            "id": "exi-11",
+            "title": "Caso: Ventas por canal y región",
+            "minutes": 28,
+            "description": "Dinámicas + segmentadores + KPI + gráfico."
+          },
+          {
+            "id": "exi-12",
+            "title": "Caso: Inventario y rotación",
+            "minutes": 26,
+            "description": "Criterios, ranking, alertas y reporte listo."
+          }
+        ]
+      }
+    ],
+    "evaluations": [
+      {
+        "id": "exi-q1",
+        "type": "Quiz",
+        "title": "Quiz • Búsquedas y criterios",
+        "questionCount": 20,
+        "timeLimit": "20 min",
+        "passingScore": 70
+      },
+      {
+        "id": "exi-q2",
+        "type": "Quiz",
+        "title": "Quiz • Tablas dinámicas",
+        "questionCount": 25,
+        "timeLimit": "25 min",
+        "passingScore": 70
+      },
+      {
+        "id": "exi-ex",
+        "type": "Examen",
+        "title": "Examen final • Excel Intermedio",
+        "questionCount": 40,
+        "timeLimit": "40 min",
+        "passingScore": 75
+      }
+    ],
+    "resources": [
+      {
+        "title": "Dataset: ventas_sample.csv",
+        "type": "Descarga",
+        "note": "Mock demo"
+      },
+      {
+        "title": "Plantilla: dashboard KPI",
+        "type": "Descarga",
+        "note": "Mock demo"
+      },
+      {
+        "title": "Cheatsheet: BUSCARX y criterios",
+        "type": "PDF",
+        "note": "Mock demo"
+      }
+    ]
+  },
+  {
+    "slug": "word-productividad",
+    "title": "Word: Plantillas, estilos y documentación",
+    "category": "Word",
+    "level": "Nivel Básico",
+    "duration": "5h 40m",
+    "instructor": "Lic. Andrea Huamán",
+    "rating": "4.6",
+    "description": "Crea documentos profesionales con estilos, tablas, encabezados, índices y exportación limpia a PDF. Ideal para informes y manuales.",
+    "learningOutcomes": [
+      "Usar estilos para consistencia (títulos, subtítulos, cuerpo).",
+      "Crear tablas limpias, encabezados/pies y numeración.",
+      "Generar índice automático y referencias básicas.",
+      "Exportar a PDF con buena presentación."
+    ],
+    "modules": [
+      {
+        "title": "Módulo 1 • Base y formato",
+        "lessons": [
+          {
+            "id": "wrd-01",
+            "title": "Estilos: por qué importan",
+            "minutes": 14,
+            "description": "Evita el ‘formato manual’ y gana consistencia."
+          },
+          {
+            "id": "wrd-02",
+            "title": "Plantillas y estructura de informe",
+            "minutes": 18,
+            "description": "Portada, secciones, saltos y configuración de página."
+          }
+        ]
+      },
+      {
+        "title": "Módulo 2 • Tablas e imágenes",
+        "lessons": [
+          {
+            "id": "wrd-03",
+            "title": "Tablas limpias y alineación",
+            "minutes": 18,
+            "description": "Tablas que se leen bien: espaciado, bordes, encabezados."
+          },
+          {
+            "id": "wrd-04",
+            "title": "Imágenes, figuras y leyendas",
+            "minutes": 16,
+            "description": "Insertar, ajustar texto, y mantener orden."
+          }
+        ]
+      },
+      {
+        "title": "Módulo 3 • Índices y referencias",
+        "lessons": [
+          {
+            "id": "wrd-05",
+            "title": "Índice automático y navegación",
+            "minutes": 22,
+            "description": "Títulos 1/2/3, tabla de contenido y actualización."
+          },
+          {
+            "id": "wrd-06",
+            "title": "Referencias básicas (citas simples)",
+            "minutes": 12,
+            "description": "Notas, referencias internas y consistencia."
+          }
+        ]
+      },
+      {
+        "title": "Módulo 4 • Entrega profesional",
+        "lessons": [
+          {
+            "id": "wrd-07",
+            "title": "Revisión, control de cambios y comentarios",
+            "minutes": 18,
+            "description": "Flujo de aprobación con equipo."
+          },
+          {
+            "id": "wrd-08",
+            "title": "Exportación y PDF final",
+            "minutes": 12,
+            "description": "PDF, compatibilidad y checklist final."
+          }
+        ]
+      }
+    ],
+    "evaluations": [
+      {
+        "id": "wrd-q1",
+        "type": "Quiz",
+        "title": "Quiz • Estilos y estructura",
+        "questionCount": 15,
+        "timeLimit": "15 min",
+        "passingScore": 70
+      },
+      {
+        "id": "wrd-ex",
+        "type": "Examen",
+        "title": "Examen final • Word",
+        "questionCount": 25,
+        "timeLimit": "25 min",
+        "passingScore": 75
+      }
+    ],
+    "resources": [
+      {
+        "title": "Plantilla: informe (DOCX)",
+        "type": "Descarga",
+        "note": "Mock demo"
+      },
+      {
+        "title": "Checklist: entrega de documento",
+        "type": "PDF",
+        "note": "Mock demo"
+      },
+      {
+        "title": "Guía: estilos rápidos",
+        "type": "PDF",
+        "note": "Mock demo"
+      }
+    ]
+  },
+  {
+    "slug": "powerpoint-diseno",
+    "title": "PowerPoint: Presentaciones tipo Apple",
+    "category": "PowerPoint",
+    "level": "Nivel Intermedio",
+    "duration": "6h 20m",
+    "instructor": "Arq. Martín Cárdenas",
+    "rating": "4.7",
+    "description": "Diseña slides minimalistas con retícula, jerarquía visual y storytelling. Presentaciones que se ven premium y comunican claro.",
+    "learningOutcomes": [
+      "Crear una retícula y sistema de tipografía consistente.",
+      "Construir una narrativa (problema → solución → impacto).",
+      "Usar animaciones limpias sin distraer.",
+      "Exportar y presentar con seguridad."
+    ],
+    "modules": [
+      {
+        "title": "Módulo 1 • Sistema visual",
+        "lessons": [
+          {
+            "id": "ppt-01",
+            "title": "Retícula y alineación",
+            "minutes": 18,
+            "description": "Orden visual y consistencia; cómo alinear sin perder tiempo."
+          },
+          {
+            "id": "ppt-02",
+            "title": "Tipografía y jerarquía",
+            "minutes": 20,
+            "description": "Títulos grandes, texto mínimo, y lectura rápida."
+          }
+        ]
+      },
+      {
+        "title": "Módulo 2 • Diseño de slides",
+        "lessons": [
+          {
+            "id": "ppt-03",
+            "title": "Slides de datos (sin caos)",
+            "minutes": 22,
+            "description": "Gráficos claros, etiquetas y contraste correcto."
+          },
+          {
+            "id": "ppt-04",
+            "title": "Iconos, imágenes y consistencia",
+            "minutes": 18,
+            "description": "Uso correcto de imágenes e íconos, sin sobrecargar."
+          }
+        ]
+      },
+      {
+        "title": "Módulo 3 • Storytelling",
+        "lessons": [
+          {
+            "id": "ppt-05",
+            "title": "Estructura de pitch y narrativa",
+            "minutes": 24,
+            "description": "Inicio fuerte, tensión, solución, resultados."
+          },
+          {
+            "id": "ppt-06",
+            "title": "Animaciones premium (mínimas)",
+            "minutes": 18,
+            "description": "Transiciones y animaciones sutiles."
+          }
+        ]
+      },
+      {
+        "title": "Módulo 4 • Caso práctico",
+        "lessons": [
+          {
+            "id": "ppt-07",
+            "title": "Caso: presentación ejecutiva 10 slides",
+            "minutes": 30,
+            "description": "Construcción completa con checklist de calidad."
+          }
+        ]
+      }
+    ],
+    "evaluations": [
+      {
+        "id": "ppt-q1",
+        "type": "Quiz",
+        "title": "Quiz • Retícula y jerarquía",
+        "questionCount": 18,
+        "timeLimit": "18 min",
+        "passingScore": 70
+      },
+      {
+        "id": "ppt-q2",
+        "type": "Quiz",
+        "title": "Quiz • Storytelling",
+        "questionCount": 18,
+        "timeLimit": "18 min",
+        "passingScore": 70
+      },
+      {
+        "id": "ppt-ex",
+        "type": "Examen",
+        "title": "Examen final • PowerPoint",
+        "questionCount": 30,
+        "timeLimit": "30 min",
+        "passingScore": 75
+      }
+    ],
+    "resources": [
+      {
+        "title": "Plantilla: deck estilo Rapidu (PPTX)",
+        "type": "Descarga",
+        "note": "Mock demo"
+      },
+      {
+        "title": "Checklist: revisión de slides",
+        "type": "PDF",
+        "note": "Mock demo"
+      },
+      {
+        "title": "Guía: storytelling rápido",
+        "type": "PDF",
+        "note": "Mock demo"
+      }
+    ]
+  }
+]
